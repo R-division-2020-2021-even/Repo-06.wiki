@@ -18,7 +18,7 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 		
 |sl.no|obervation of surveys|Requirements|
 |-----|---------------------|------------|
-|1|cost|IT should be within the budget|
+|1|cost|It should be within the budget|
 |2|weight of the machine|lighter the better|
 |3|materials to be used|they must be non toxic , no sharp objects, ecofriendly|
 |4|size of machine|compact|
