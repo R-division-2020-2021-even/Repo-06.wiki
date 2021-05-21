@@ -14,8 +14,10 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |9	|should it run on battery or electricity	 |electricity	            |y|-|-|		
 |10	|how should your system be	                 |user friendly        	    |y|-|-|		
 |11	|what are the other features required	         |safe for kids 	    |y|-|-|		
-|12	|what amount of electricity to be consumed 	 |lesser the better	    |y|-|-|		
-		
+|12	|what amount of electricity to be consumed 	 |lesser the better	    |y|-|-|
+
+## Basic survey and requirement	
+observation from literature survey	
 |sl.no|obervation of surveys|Requirements|
 |-----|---------------------|------------|
 |1|cost|It should be within the budget|
