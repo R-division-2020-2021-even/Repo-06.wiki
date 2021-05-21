@@ -16,7 +16,7 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |11	|what are the other features required	         |safe for kids 	    |y|-|-|		
 |12	|what amount of electricity to be consumed 	 |lesser the better	    |y|-|-|
 
-## Basic survey and requirement	
+## 1.2Basic survey and requirement	
 observation from literature survey	
 |sl.no|obervation of surveys|Requirements|
 |-----|---------------------|------------|
@@ -27,7 +27,7 @@ observation from literature survey
 |5|working|1-2 hours
 
 
-## Identifying client's objectives
+## 1.3Identifying client's objectives
 objectives identified
  |sl.no| objectives |
  |-----|------------|
