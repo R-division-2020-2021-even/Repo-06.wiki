@@ -1,7 +1,7 @@
 			
-|Sl. No|Questions|Answers|Objectives|Constraints|Functions|
-|------|---------|-------|----------|-----------|---------|
-|1       |what is the budget for the project 	         |below 2000		    |y	
+|Sl. No |Questions|Answers|Objectives|Constraints|Functions|
+|-------|---------|-------|----------|-----------|---------|
+|1      |what is the budget for the project 	         |below 2000		    |y	
 |2	|how much space is required  	                 |1.5ft*1.5ft*1.5ft	    |y	
 |3	|what kind of bot is required	                 |self playing	            |y		
 |4	|what should be the minimum weight of the bot 	 |the lesser the better	    |y		
