@@ -36,4 +36,5 @@ objectives identified
  |3|machine should be portable|
  |4|machine should run on battery or electricity|
  |5|machine should be user friendly|
- |6|
+ |6|other features required|
+ |7|amount of electricity to be consumed|
