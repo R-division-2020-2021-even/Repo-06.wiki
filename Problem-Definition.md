@@ -16,3 +16,10 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |11	|what are the other features required	         |safe for kids 	    |y|-|-|		
 |12	|what amount of electricity to be consumed 	 |lesser the better	    |y|-|-|		
 		
+|sl.no|obervation of surveys|Requirements|
+|-----|---------------------|------------|
+|1|cost|IT should be within the budget|
+|2|weight of the machine|lighter the better|
+|3|materials to be used|they must be non toxic , no sharp objects, ecofriendly|
+|4|size of machine|compact|
+|5|working|1-2 hours
