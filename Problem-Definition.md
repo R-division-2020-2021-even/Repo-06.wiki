@@ -7,14 +7,13 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |2	|how much space is required  	                 |1.5ft*1.5ft*1.5ft	    |-|y|-|	
 |3	|what kind of bot is required	                 |self playing	            |y|-|-|		
 |4	|what should be the minimum weight of the bot 	 |the lesser the better	    |y|-|-|		
-|5	|how many different kinds of rythm can it play	 |2		            |-|y|-|
-|6	|what is the main purpose of the bot	         |to play xylophone 	    |-|-|y|
-|7	|what are the playing hours	                 |1hour		            |-|y|-|	
-|8	|should it be portable	                         |yes	                    |y|-|-|	
-|9	|should it run on battery or electricity	 |electricity	            |y|-|-|		
-|10	|how should your system be	                 |user friendly        	    |y|-|-|		
-|11	|what are the other features required	         |safe for kids 	    |y|-|-|		
-|12	|what amount of electricity to be consumed 	 |lesser the better	    |y|-|-|
+|5	|what is the main purpose of the bot	         |to play xylophone 	    |-|-|y|
+|6	|what are the playing hours	                 |1hour		            |-|y|-|	
+|7	|should it be portable	                         |yes	                    |y|-|-|	
+|8	|should it run on battery or electricity	 |electricity	            |y|-|-|		
+|9	|how should your system be	                 |user friendly        	    |y|-|-|		
+|10	|what are the other features required	         |safe for kids 	    |y|-|-|		
+|11	|what amount of electricity to be consumed 	 |lesser the better	    |y|-|-|
 
 ## 1.2Basic survey and requirement	
 observation from literature survey	
@@ -38,16 +37,19 @@ objectives identified
  |5|machine should be user friendly|
  |6|other features required|
  |7|amount of electricity to be consumed|
+ ### problem definition 1.1 : design a self playing bot which plays xylophone and is user friendly and portable 
 
 ## 1.4 Identify constraints
 |sl.no|Constraints|
 |-----|-----------|
 |1|budget of project|
 |2|space required by bot|
-|3|number of rythms  played|
-|4|playing hours|
+|3|playing hours|
+### problem definition 1.2: design a self playing bot which plays xylophone and is user friendly and portable.The space consumed by the bot should be wihin 1.5 cubic feet and the playing hours should be 1-2 hours. the budget to make the bot should not exceed  Rs 2000.
+
 
 ##  1.5 establish function
 |sl.no|Functions|
 |-----|---------|
 |1|Main purpose of bot|
+### problem definition 1.3: design a self playing bot which plays xylophone and is user friendly and portable.The space consumed by the bot should be wihin 1.5 cubic feet and the playing hours should be 1-2 hours. the budget to make the bot should not exceed  Rs 2000.
