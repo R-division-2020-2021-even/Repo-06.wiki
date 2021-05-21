@@ -25,3 +25,15 @@ observation from literature survey
 |3|materials to be used|they must be non toxic , no sharp objects, ecofriendly|
 |4|size of machine|compact|
 |5|working|1-2 hours
+
+
+## Identifying client's objectives
+objectives identified
+ |sl.no| objectives |
+ |-----|------------|
+ |1|kind of bot|
+ |2|minimum weight of bot|
+ |3|machine should be portable|
+ |4|machine should run on battery or electricity|
+ |5|machine should be user friendly|
+ |6|
