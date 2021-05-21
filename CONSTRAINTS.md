@@ -1,4 +1,4 @@
-H21.4 Identify constraints
+H2 1.4 Identify constraints
 |sl.no|Constraints|
 |-----|-----------|
 |1|budget of project|
@@ -6,7 +6,7 @@ H21.4 Identify constraints
 |3|number of rythms  played|
 |4|playing hours|
 
-H21.5 establish function
+H2 1.5 establish function
 |sl.no|Functions|
 |-----|---------|
 |1|Main purpose of bot|
