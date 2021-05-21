@@ -37,7 +37,8 @@ objectives identified
  |5|machine should be user friendly|
  |6|other features required|
  |7|amount of electricity to be consumed|
- ### problem definition 1.1 : design a self playing bot which plays xylophone and is user friendly and portable 
+ ### problem definition 1.1 : 
+_design a self playing bot which plays xylophone and is user friendly and portable_ 
 
 ## 1.4 Identify constraints
 |sl.no|Constraints|
@@ -45,11 +46,13 @@ objectives identified
 |1|budget of project|
 |2|space required by bot|
 |3|playing hours|
-### problem definition 1.2: design a self playing bot which plays xylophone and is user friendly and portable.The space consumed by the bot should be wihin 1.5 cubic feet and the playing hours should be 1-2 hours. the budget to make the bot should not exceed  Rs 2000.
+### problem definition 1.2: 
+_design a self playing bot which plays xylophone and is user friendly and portable.The space consumed by the bot should be wihin 1.5 cubic feet and the playing hours should be 1-2 hours. the budget to make the bot should not exceed  Rs 2000._
 
 
 ##  1.5 establish function
 |sl.no|Functions|
 |-----|---------|
 |1|Main purpose of bot|
-### problem definition 1.3: design a self playing bot which plays xylophone and is user friendly and portable.The space consumed by the bot should be wihin 1.5 cubic feet and the playing hours should be 1-2 hours. the budget to make the bot should not exceed  Rs 2000.
+### problem definition 1.3: 
+_design a self playing bot which plays xylophone and is user friendly and portable.The space consumed by the bot should be wihin 1.5 cubic feet and the playing hours should be 1-2 hours. the budget to make the bot should not exceed  Rs 2000._
