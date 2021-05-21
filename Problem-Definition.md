@@ -1,5 +1,6 @@
-### ## Need statement:
-A school in Hubballi wishes to set up a musical instruments room. To build craze among little kids, the school is looking for some robots that can play musical instruments and entertain the kids.			
+# Need statement:
+A school in Hubballi wishes to set up a musical instruments room. To build craze among little kids, the school is looking for some robots that can play musical instruments and entertain the kids.
+## 1.1 Question and answer			
 |Sl. No |Questions|Answers|Objectives|Constraints|Functions|
 |-------|---------|-------|----------|-----------|---------|
 |1      |what is the budget for the project 	         |below 2000		    |-|y|-|
