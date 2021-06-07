@@ -7,54 +7,8 @@ NAME:Aanchal G Pawar     ROLL NO.:1864
 The Music Robot is built with the timing belt, sliding rail, step motor, electromagnet, motor driver and an Arduino Uno.the robot can be controlled by application via USB cable installed on computer, and it can also be controlled by the Smartphone through the Bluetooth. 
 the driven pulley, slider device, stepmotor and electronic module are placed on the slider , timing belt is added . xylophone hammer is installed on the beam which is inturn connected to the previously placed elements on the slider
 step motor controller is connected to the arduino shield which is connected to a limit switch, solenoid also is connected to arduino shield 
-connect arduino to the computer and upload the arduino code|1 × Beam 0808-80
-1 × Beam 0808-128
-3 × Beam 0824-64
-5 × Beam 0824-80
-7 × Beam 0824-96
-1 × Beam 0824-128
-1 × Plate 7x9
-1 × Bracket 3×6
-4 × Bracket 3×3
-1 × Step Motor Bracket
-2 × Timing Pulley 90T
-4 × Timing Pulley Slice 90T
-1 × Link Rod
-2 × Slider 496
-1 × Timing Belt 2m
-8 × V-slot Bearing
-4 × Flange Bearing 4×8×3mm
-1 × Shaft Connector 4mm
-2 × Threaded Shaft 4×31mm
-2 × Shaft Collar 4mm
-5 × Headless Screw M3×5
-15 × Plastic Rivet R4120
-4 × Plastic Rivet R3075
-20 × Plastic Ring 4x7x2mm
-10 × Plastic Ring 4x8x1mm
-4 × Countersunk Screw M3×8
-15 × Screw M4×8
-50 × Screw M4×14
-10 × Screw M4×22
-20 × Nut M4
-20 × Nylon Lock Nut 4mm
-1 × Cross Screwdriver
-1 × Screwdriver 3mm
-2 × Screwdriver 1.5mm
-5 × Nylon Cable Ties|1 × Meduino
-1 × Acrylic Arduino Bracket
-1 × Me-BaseShield
-1 × Solenoid-12V
-1 × Stepper Motor
-1 × Me-Stepper Motor Driver
-1 × Me-Limit Switch
-1 × USB Cable
-2 × 6P6C cable 20cm
-1 × Wall Adapter Power Supply - 12VDC
-
-Xylophone:
-1 × Xylophone
-1 × Xylophone Hammer|
+connect arduino to the computer and upload the arduino code|1 × Beam 0808-80 1 × Beam 0808-1283 × Beam 0824-645 × Beam 0824-807 × Beam 0824-961 × Beam 0824-1281 × Plate 7x91 × Bracket 3×64 × Bracket 3×31 × Step Motor Bracket2 × Timing Pulley 90T4 × Timing Pulley Slice 90T1 × Link Rod2 × Slider 4961 × Timing Belt 2m8 × V-slot Bearing4 × Flange Bearing 4×8×3mm1 × Shaft Connector 4mm2 × Threaded Shaft 4×31mm2 × Shaft Collar 4mm5 × Headless Screw M3×515 × Plastic Rivet R4120 4 × Plastic Rivet R307520 × Plastic Ring 4x7x2mm10 × Plastic Ring 4x8x1mm4 × Countersunk Screw M3×815 × Screw M4×8 50 × Screw M4×14
+10 × Screw M4×2220 × Nut M4 20 × Nylon Lock Nut 4mm 1 × Cross Screwdriver1 × Screwdriver 3mm2 × Screwdriver 1.5mm5 × Nylon Cable Ties|1 × Meduino1 × Acrylic Arduino Bracket 1 × Me-BaseShield 1 × Solenoid-12 1 × Stepper Motor 1 × Me-Stepper Motor Driver 1 × Me-Limit Switch 1 × USB Cable 2 × 6P6C cable 20cm1 × Wall Adapter Power Supply - 12VDCXylophone1 × Xylophone 1 × Xylophone Hammer|
 
  
 
