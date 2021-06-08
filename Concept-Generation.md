@@ -11,3 +11,4 @@
 
 
 ## Means used in concepts:
+![Screenshot (151)](https://user-images.githubusercontent.com/83963301/121122973-0eff3300-c840-11eb-801c-27c7e059983e.png)
