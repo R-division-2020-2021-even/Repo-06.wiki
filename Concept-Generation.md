@@ -6,6 +6,8 @@
 ![Screenshot (156)](https://user-images.githubusercontent.com/83963301/121122478-27228280-c83f-11eb-91f7-7859bf310631.png)
 
 
-## 
+## Morphological chart:
+![Screenshot (150)](https://user-images.githubusercontent.com/83963301/121122672-7f598480-c83f-11eb-937f-f7d15dbedd83.png)
+
 
 
